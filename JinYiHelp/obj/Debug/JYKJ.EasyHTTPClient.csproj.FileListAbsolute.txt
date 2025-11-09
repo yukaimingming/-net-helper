@@ -1,0 +1,10 @@
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\JYKJ.EasyHTTPClient.dll.config
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\JYKJ.EasyHTTPClient.dll
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\JYKJ.EasyHTTPClient.pdb
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\Newtonsoft.Json.dll
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\SharpCompress.dll
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\bin\Debug\v8sharp.dll
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\obj\Debug\JYKJ.EasyHTTPClient.csproj.CoreCompileInputs.cache
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\obj\Debug\JYKJ.EasyHTTPClient.csproj.CopyComplete
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\obj\Debug\JYKJ.EasyHTTPClient.dll
+D:\svn\JYKJ\JYKJ.EasyHTTPClient\obj\Debug\JYKJ.EasyHTTPClient.pdb

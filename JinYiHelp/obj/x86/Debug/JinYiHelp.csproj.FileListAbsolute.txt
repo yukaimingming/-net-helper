@@ -1,0 +1,2 @@
+D:\客户源码--余开明\.NET源码\常用\JYKJc_jb51\JYKJ\JinYiHelp\obj\x86\Debug\JinYiHelp.csproj.AssemblyReference.cache
+D:\客户源码--余开明\.NET源码\常用\JYKJc_jb51\JYKJ\JinYiHelp\obj\x86\Debug\JinYiHelp.csproj.CoreCompileInputs.cache

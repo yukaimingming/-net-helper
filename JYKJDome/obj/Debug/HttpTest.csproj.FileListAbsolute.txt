@@ -1,0 +1,15 @@
+D:\svn\JYKJ\HttpTest\bin\Debug\HttpTest.exe.config
+D:\svn\JYKJ\HttpTest\bin\Debug\HttpTest.exe
+D:\svn\JYKJ\HttpTest\bin\Debug\HttpTest.pdb
+D:\svn\JYKJ\HttpTest\bin\Debug\JYKJ.EasyHTTPClient.dll
+D:\svn\JYKJ\HttpTest\bin\Debug\JYKJ.EasyHTTPClient.pdb
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.csprojAssemblyReference.cache
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.Form_test.resources
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.Properties.Resources.resources
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.csproj.GenerateResource.cache
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.csproj.CoreCompileInputs.cache
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.csproj.CopyComplete
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.exe
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.pdb
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.Form_Win32.resources
+D:\svn\JYKJ\HttpTest\obj\Debug\HttpTest.Form_DM.resources
